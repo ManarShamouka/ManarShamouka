@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Manar Shamouka
 
-<!--
-**ManarShamouka/ManarShamouka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a frontend trainee at **DEVMMND**.
 
-Here are some ideas to get you started:
+## What I Know
+- HTML
+- CSS
+- Tailwind CSS
+- JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Learning Now
+- Building frontend projects and practicing Git & GitHub
+
+## Contact Me
+- Email: m.shamouka@devmmnd.com
+
+
+
